@@ -1,6 +1,6 @@
 # 06 · Smart Parking Occupancy Counter
 
-[← all projects](../README.md)
+[← full portfolio](https://github.com/vanoxide/document-scanner)
 
 Watches a car park from **one fixed camera** and reports which marked bays are occupied, all day,
 through changing daylight, drifting cloud shadows and pedestrians walking through empty bays. It also
@@ -50,7 +50,9 @@ through bays, and the lot has oil stains. Every bay's true state is known for ev
 ## How to run
 
 ```bash
-cd 06-parking-occupancy
+git clone https://github.com/vanoxide/cv-parking-occupancy
+cd cv-parking-occupancy
+pip install -r requirements.txt
 python evaluate.py                                   # benchmark + chart + demo
 python parking.py --video carpark.mp4 --bays my_bays.json --threshold 0.012
 ```

@@ -14,7 +14,7 @@ import numpy as np
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from cvkit import label, save_gif, write_results  # noqa: E402
 from parking import BayMonitor, draw  # noqa: E402
 from synth import bays_in_image, make_day  # noqa: E402
